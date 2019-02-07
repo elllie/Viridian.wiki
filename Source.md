@@ -64,3 +64,9 @@ https://sciencing.com/carbon-footprint-plastic-bottle-12307187.html
 1875 pts / 16 (for replacing a single 16 oz disposable bottle)
 
 **a13 pts:** 117. remember this is **per oz**. filling a regular size bottle should give you a reasonable amount of points.
+
+# a15, a16
+
+#### (all recycling)
+
+**pts:** 3150
