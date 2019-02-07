@@ -25,8 +25,42 @@ vegan diet: 0.00136986301 tons = 2.73972602 lbs per meal
 
 **a4 pts:** (4.56621004 - 2.73972602) * 10000 = **18265**
 
-# a5
+# a5, a7, a8, a9, a10, a12
 
-### aka Numbers I Pulled Out Of My Ass Because There Is Really No Source
+###### aka Numbers I Pulled Out Of My Ass Because There Is Really No Source
 
-**pts:** 10000 (all are automatically a single pound because they should be rewarded but have no intrinsic value)
+**pts:** 10000 (all are automatically a single pound because they should be rewarded but have no accurately measurable value)
+
+except **a12** because I think it is extremely important: 100000
+
+**a7 paper and plastic:** 10
+
+# a6
+
+https://www.apple.com/environment/reports/
+
+using iPhone as a general model. 80% of emissions come from production. average of all the recent model's emissions in kg:
+
+(79 + 68 + 57 + 67 + 56 + 45 + 63 + 54 + 110 + 95 + 65) / 11 = 69 * .8 = 55.2 kg on average to produce an iPhone.
+
+converted to lbs is 121.6952, so **a6 points:**  1216952
+
+# a11
+
+https://timeforchange.org/plastic-bags-and-plastic-bottles-CO2-emissions
+
+> For 5 plastic bags you get 1 kg of CO2.
+
+so basically .2kg per bag = 0.440925 lbs = **4409 pts**
+
+# a13
+
+https://www.bottledwater.org/news/weight-pet-bottled-water-containers-has-decreased-326-over-past-eight-years
+
+however, for ease of calculation i am making the "grams of plastic" to "oz of water" ratio 1:1. 
+
+https://sciencing.com/carbon-footprint-plastic-bottle-12307187.html
+
+1875 pts / 16 (for replacing a single 16 oz disposable bottle)
+
+**a13 pts:** 117. remember this is **per oz**. filling a regular size bottle should give you a reasonable amount of points.
