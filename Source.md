@@ -25,13 +25,13 @@ vegan diet: 0.00136986301 tons = 2.73972602 lbs per meal
 
 **a4 pts:** (4.56621004 - 2.73972602) * 10000 = **18265**
 
-# a5, a7, a8, a9, a10, a12
+# a5, a7, a8, a9, a10, a12, a14
 
 ###### aka Numbers I Pulled Out Of My Ass Because There Is Really No Source
 
 **pts:** 10000 (all are automatically a single pound because they should be rewarded but have no accurately measurable value)
 
-except **a12** because I think it is extremely important: 100000
+except **a12 and a14** because I think they are extremely important: 100000
 
 **a7 paper and plastic:** 10
 
