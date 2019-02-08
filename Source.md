@@ -25,13 +25,17 @@ vegan diet: 0.00136986301 tons = 2.73972602 lbs per meal
 
 **a4 pts:** (4.56621004 - 2.73972602) * 10000 = **18265**
 
-# a5, a7, a8, a9, a10, a12, a14
+# a5, a7, a8, a9, a10, a12, a14, a23, a24, a25, a26, a27
 
 ###### aka Numbers I Pulled Out Of My Ass Because There Is Really No Source
 
 **pts:** 10000 (all are automatically a single pound because they should be rewarded but have no accurately measurable value)
 
 except **a12 and a14** because I think they are extremely important: 100000
+
+cardboard **paper** saved is same as recycling. e-statements is 28 sheets ~ 1oz.
+
+plastic bag **plastic** is 4 grams, the weight of the bag. razor is 8 grams, the weight of the razor.
 
 **a7 paper and plastic:** 10
 
@@ -65,8 +69,14 @@ https://sciencing.com/carbon-footprint-plastic-bottle-12307187.html
 
 **a13 pts:** 117. remember this is **per oz**. filling a regular size bottle should give you a reasonable amount of points.
 
-# a15, a16
+# a15, a16, a17, a18, a19, a20, a21, a22
 
 #### (all recycling)
 
 **pts:** 3150
+
+1 gram of plastic / 28 sheets of paper
+
+# a28, a29
+
+information from https://www.carbonfootprint.com/calculator.aspx
