@@ -1,1 +1,1 @@
-Welcome to the Vridian wiki!
+Welcome to the Viridian wiki!
